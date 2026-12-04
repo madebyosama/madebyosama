@@ -36,10 +36,6 @@ Currently building **Loqaat**. Previously co-founded **SolversCave**.
 
 <table>
   <tr>
-    <td valign="middle"><img src="./assets/images/projects/desk.png" width="32" height="32" alt="" /></td>
-    <td valign="middle"><b><a href="https://desk.madebyosama.com">Deskboard</a></b><br />A free-form board for arranging websites.</td>
-  </tr>
-  <tr>
     <td valign="middle"><img src="./assets/images/projects/flipclock.png" width="32" height="32" alt="" /></td>
     <td valign="middle"><b><a href="https://flipclock.madebyosama.com">Flip Clock</a></b><br />Timer, stopwatch and alarm.</td>
   </tr>
@@ -50,10 +46,6 @@ Currently building **Loqaat**. Previously co-founded **SolversCave**.
   <tr>
     <td valign="middle"><img src="./assets/images/projects/notes.png" width="32" height="32" alt="" /></td>
     <td valign="middle"><b><a href="https://notes.madebyosama.com">Notes</a></b><br />Syncable notes across devices.</td>
-  </tr>
-  <tr>
-    <td valign="middle"><img src="./assets/images/projects/workout.png" width="32" height="32" alt="" /></td>
-    <td valign="middle"><b><a href="https://workout.madebyosama.com">Workout</a></b><br />Workout tracker with rest timer.</td>
   </tr>
   <tr>
     <td valign="middle"><img src="./assets/images/projects/tools.svg" width="32" height="32" alt="" /></td>
