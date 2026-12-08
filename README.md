@@ -54,22 +54,22 @@ Syncable notes across devices.</td>
 Free, private tools that run in your browser.</td>
   </tr>
   <tr>
-    <td></td>
+    <td valign="middle"><img src="./assets/images/projects/desk.png" width="32" height="32" alt="" /></td>
     <td valign="middle"><b><a href="https://desk.madebyosama.com">Desk</a></b>  
 Free-form workspace for arranging windows and layouts.</td>
   </tr>
   <tr>
-    <td></td>
+    <td valign="middle"><img src="https://dock.madebyosama.com/img/icons/icon-512.png" width="32" height="32" alt="" /></td>
     <td valign="middle"><b><a href="https://dock.madebyosama.com">Dock</a></b>  
 A personal launchpad for your favorite links.</td>
   </tr>
   <tr>
-    <td></td>
+    <td valign="middle"><img src="https://promptly.madebyosama.com/apple-icon.png?apple-icon.1w671ugxtqjb-.png" width="32" height="32" alt="" /></td>
     <td valign="middle"><b><a href="https://promptly.madebyosama.com">Promptly</a></b>  
 AI prompt library with reusable templates, version history, and sharing.</td>
   </tr>
   <tr>
-    <td></td>
+    <td valign="middle"><img src="https://plan.madebyosama.com/apple-touch-icon.png" width="32" height="32" alt="" /></td>
     <td valign="middle"><b><a href="https://plan.madebyosama.com">Plan</a></b>  
 A planning calendar for mapping your activities and routines.</td>
   </tr>
