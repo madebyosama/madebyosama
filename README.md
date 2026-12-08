@@ -1,6 +1,4 @@
-<div align="center">
-
-<img src="./assets/images/profile-pic.png" width="88" height="88" alt="Osama" />
+<div align="center"> <img src="./assets/images/profile-pic.png" width="88" height="88" alt="Osama" />
 
 # Osama
 
@@ -27,7 +25,7 @@ Currently building **Loqaat**. Previously co-founded **SolversCave**.
 ### Experience
 
 | Company | Role | Period |
-|:--|:--|:--|
+| --- | --- | --- |
 | Loqaat | Founder | 2025 — Present |
 | SolversCave | Cofounder | 2020 — 2023 |
 | Morosoft | Website Designer | 2018 — 2019 |
@@ -35,21 +33,45 @@ Currently building **Loqaat**. Previously co-founded **SolversCave**.
 ### Side Projects
 
 <table>
-  <tr>
+<tr>
     <td valign="middle"><img src="./assets/images/projects/flipclock.png" width="32" height="32" alt="" /></td>
-    <td valign="middle"><b><a href="https://flipclock.madebyosama.com">Flip Clock</a></b><br />Timer, stopwatch and alarm.</td>
+    <td valign="middle"><b><a href="https://flipclock.madebyosama.com">Flip Clock</a></b>  
+Timer, stopwatch and alarm.</td>
   </tr>
   <tr>
     <td valign="middle"><img src="./assets/images/projects/notebook.png" width="32" height="32" alt="" /></td>
-    <td valign="middle"><b><a href="https://notebook.madebyosama.com">Notebook</a></b><br />Minimal notes app.</td>
+    <td valign="middle"><b><a href="https://notebook.madebyosama.com">Notebook</a></b>  
+Minimal notes app.</td>
   </tr>
   <tr>
     <td valign="middle"><img src="./assets/images/projects/notes.png" width="32" height="32" alt="" /></td>
-    <td valign="middle"><b><a href="https://notes.madebyosama.com">Notes</a></b><br />Syncable notes across devices.</td>
+    <td valign="middle"><b><a href="https://notes.madebyosama.com">Notes</a></b>  
+Syncable notes across devices.</td>
   </tr>
   <tr>
     <td valign="middle"><img src="./assets/images/projects/tools.svg" width="32" height="32" alt="" /></td>
-    <td valign="middle"><b><a href="https://tools.madebyosama.com">Tools</a></b><br />Free, private tools that run in your browser.</td>
+    <td valign="middle"><b><a href="https://tools.madebyosama.com">Tools</a></b>  
+Free, private tools that run in your browser.</td>
+  </tr>
+  <tr>
+    <td></td>
+    <td valign="middle"><b><a href="https://desk.madebyosama.com">Desk</a></b>  
+Free-form workspace for arranging windows and layouts.</td>
+  </tr>
+  <tr>
+    <td></td>
+    <td valign="middle"><b><a href="https://dock.madebyosama.com">Dock</a></b>  
+A personal launchpad for your favorite links.</td>
+  </tr>
+  <tr>
+    <td></td>
+    <td valign="middle"><b><a href="https://promptly.madebyosama.com">Promptly</a></b>  
+AI prompt library with reusable templates, version history, and sharing.</td>
+  </tr>
+  <tr>
+    <td></td>
+    <td valign="middle"><b><a href="https://plan.madebyosama.com">Plan</a></b>  
+A planning calendar for mapping your activities and routines.</td>
   </tr>
 </table>
 
@@ -60,5 +82,5 @@ Currently building **Loqaat**. Previously co-founded **SolversCave**.
 ---
 
 <div align="center">
-  <sub>© 2026 Osama · <a href="https://madebyosama.com">madebyosama.com</a></sub>
+<sub>© 2026 Osama · <a href="https://madebyosama.com">madebyosama.com</a></sub>
 </div>
