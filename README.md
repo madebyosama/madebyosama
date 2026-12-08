@@ -73,6 +73,11 @@ AI prompt library with reusable templates, version history, and sharing.</td>
     <td valign="middle"><b><a href="https://plan.madebyosama.com">Plan</a></b>  
 A planning calendar for mapping your activities and routines.</td>
   </tr>
+  <tr>
+    <td valign="middle"><img src="https://leads.madebyosama.com/favicon.png" width="32" height="32" alt="" /></td>
+    <td valign="middle"><b><a href="https://leads.madebyosama.com">Leads</a></b>  
+A simple lead manager for organizing prospects and tracking outreach.</td>
+  </tr>
 </table>
 
 ### Connect
