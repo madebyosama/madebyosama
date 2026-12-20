@@ -78,6 +78,41 @@ A planning calendar for mapping your activities and routines.</td>
     <td valign="middle"><b><a href="https://leads.madebyosama.com">Leads</a></b>  
 A simple lead manager for organizing prospects and tracking outreach.</td>
   </tr>
+  <tr>
+    <td valign="middle"><img src="https://files.madebyosama.com/icons/apple-touch-icon.png" width="32" height="32" alt="" /></td>
+    <td valign="middle"><b><a href="https://files.madebyosama.com">Porthole</a></b>  
+Browse a whole folder of photos and videos on one canvas, with no upload.</td>
+  </tr>
+  <tr>
+    <td valign="middle"><img src="./assets/images/projects/beacon.svg" width="32" height="32" alt="" /></td>
+    <td valign="middle"><b><a href="https://beacon.madebyosama.com">Beacon</a></b>  
+Give it words and a voice, get back a lyrics video.</td>
+  </tr>
+  <tr>
+    <td valign="middle"><img src="https://easel.madebyosama.com/icons/favicon.svg" width="32" height="32" alt="" /></td>
+    <td valign="middle"><b><a href="https://easel.madebyosama.com">Easel</a></b>  
+Every photo in a folder, side by side on one zoomable canvas.</td>
+  </tr>
+  <tr>
+    <td valign="middle"><img src="https://climb.madebyosama.com/climb.svg" width="32" height="32" alt="" /></td>
+    <td valign="middle"><b><a href="https://climb.madebyosama.com">Climb</a></b>  
+Playbooks for money, communication, relationships and other life skills.</td>
+  </tr>
+  <tr>
+    <td valign="middle"><img src="./assets/images/projects/antislop.svg" width="32" height="32" alt="" /></td>
+    <td valign="middle"><b>Antislop</b>  
+Rules and real examples to make AI-made design look made by someone.</td>
+  </tr>
+  <tr>
+    <td valign="middle"><img src="./assets/images/projects/claude101.svg" width="32" height="32" alt="" /></td>
+    <td valign="middle"><b>Claude 101</b>  
+24 short lessons to learn Claude, from your first prompt to Claude Code.</td>
+  </tr>
+  <tr>
+    <td valign="middle"><img src="./assets/images/projects/courses.svg" width="32" height="32" alt="" /></td>
+    <td valign="middle"><b><a href="https://github.com/madebyosama/courses">Courses</a></b>  
+Turn a pile of notes into short, narrated lessons.</td>
+  </tr>
 </table>
 
 ### Connect
