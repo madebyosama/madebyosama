@@ -105,7 +105,7 @@ Rules and real examples to make AI-made design look made by someone.</td>
   </tr>
   <tr>
     <td valign="middle"><img src="./assets/images/projects/claude101.svg" width="32" height="32" alt="" /></td>
-    <td valign="middle"><b>Claude 101</b>  
+    <td valign="middle"><b><a href="https://claude101.madebyosama.com">Claude 101</a></b>  
 24 short lessons to learn Claude, from your first prompt to Claude Code.</td>
   </tr>
   <tr>
