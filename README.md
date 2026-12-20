@@ -100,7 +100,7 @@ Playbooks for money, communication, relationships and other life skills.</td>
   </tr>
   <tr>
     <td valign="middle"><img src="./assets/images/projects/antislop.svg" width="32" height="32" alt="" /></td>
-    <td valign="middle"><b>Antislop</b>  
+    <td valign="middle"><b><a href="https://antislop.madebyosama.com">Antislop</a></b>  
 Rules and real examples to make AI-made design look made by someone.</td>
   </tr>
   <tr>
